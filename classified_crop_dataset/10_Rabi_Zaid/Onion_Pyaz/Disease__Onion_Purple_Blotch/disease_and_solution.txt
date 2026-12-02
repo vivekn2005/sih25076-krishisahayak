@@ -1,0 +1,41 @@
+Dataset ID: MP-ONION-10
+Season: Zaid / Perennial
+Crop: Vegetables (Tomato / Onion)
+Category: Disease
+Disease / Pest (English): Onion Purple Blotch
+Disease / Pest (Hindi): प्याज का बैंगनी धब्बा रोग (Purple Blotch)
+Cause: Alternaria porri (Fungus)
+Severity: Medium
+High-Risk MP Districts: Indore, Ujjain, Dewas, Bhopal, Sehore
+
+--- SYMPTOMS ---
+1. Small water-soaked lesions turning sunken purple-brown ovals on onion leaves
+2. Yellowish tips dying downward above the purple spots
+3. Leaves break or dry early, reducing onion bulb size
+
+--- SUMMARY (EN) ---
+Sunken purple-brown oval patches with yellowing tips on onion leaves indicate Purple Blotch fungus.
+
+--- SUMMARY (HI) ---
+प्याज की पत्तियों पर बैंगनी-भूरे धंसे हुए धब्बे और ऊपर से पीली सूखती नोक बैंगनी धब्बा (Purple Blotch) फफूंद रोग है।
+
+--- IMMEDIATE ACTION STEPS (EN) ---
+1. Avoid excessive nitrogen fertilizer and evening sprinkler irrigation.
+2. Control onion thrips early, as thrips injury lets Purple Blotch fungus enter easily.
+3. Mix a sticking agent (spreader) with fungicide spray because onion leaves are waxy.
+
+--- IMMEDIATE ACTION STEPS (HI) ---
+1. खेत में अधिक यूरिया और शाम की फव्वारा सिंचाई तुरंत रोकें।
+2. थ्रिप्स कीट को नियंत्रित रखें क्योंकि इसके घाव से बैंगनी धब्बा रोग तेजी से फैलता है।
+3. प्याज की पत्तियां चिकनी होती हैं, इसलिए दवा के साथ चिपको (Sticking agent) जरूर मिलाएं।
+
+--- ORGANIC SOLUTION ---
+EN: Spray Trichoderma viride (5 g/L) with neem oil and sticker at early spot stage.
+HI: शुरुआती अवस्था में ट्राइकोडर्मा विरिडी (5 ग्राम/लीटर) व नीम तेल चिपको के साथ छिड़कें।
+
+--- CHEMICAL / SPRAY SOLUTION ---
+EN: Spray Mancozeb 75 WP (2.5 g/L) or Tebuconazole + Trifloxystrobin (0.7 g/L) with sticker.
+HI: मैंकोज़ेब 75 WP (2.5 ग्राम/लीटर) या टेबुकोनाजोल + ट्राइफ्लॉक्सीस्ट्रोबिन (0.7 ग्राम/लीटर) चिपको मिलाकर छिड़कें।
+
+Prevention: Ensure well-drained beds and balanced potash fertilizer.
+Source: ICAR-DOGR & Indore Onion Research Advisory

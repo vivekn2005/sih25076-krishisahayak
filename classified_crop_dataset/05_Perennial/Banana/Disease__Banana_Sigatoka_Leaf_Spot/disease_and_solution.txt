@@ -1,0 +1,41 @@
+Dataset ID: MP-BAN-05
+Season: Zaid / Perennial
+Crop: Banana
+Category: Disease
+Disease / Pest (English): Banana Sigatoka Leaf Spot
+Disease / Pest (Hindi): केले का सिगाटोका पत्ती धब्बा रोग
+Cause: Mycosphaerella musicola (Fungus)
+Severity: Medium
+High-Risk MP Districts: Burhanpur, Indore, Bhopal
+
+--- SYMPTOMS ---
+1. Pale yellow streaks parallel to leaf veins on lower older leaves
+2. Streaks enlarge into dark brown or black necrotic patches with yellow halos
+3. Reduced bunch size due to early leaf drying
+
+--- SUMMARY (EN) ---
+Yellow streaks turning dark brown on banana leaves are caused by Sigatoka fungal spot during humid weather.
+
+--- SUMMARY (HI) ---
+केले की पुरानी पत्तियों पर पीली धारियां जो बाद में काले-भूरे धब्बों में बदल जाती हैं, सिगाटोका फफूंद रोग है।
+
+--- IMMEDIATE ACTION STEPS (EN) ---
+1. Cut and burn badly dried lower leaves away from the plantation.
+2. Ensure excess rainwater drains out cleanly from banana rows.
+3. Spray protective fungicide on newly emerging leaves.
+
+--- IMMEDIATE ACTION STEPS (HI) ---
+1. अधिक सूखी और खराब निचली पत्तियों को काटकर खेत से दूर जला दें।
+2. पौधों के पास जलभराव न होने दें, पानी निकासी की व्यवस्था करें।
+3. नई निकल रही पत्तियों पर अनुशंसित फफूंदनाशी का छिड़काव करें।
+
+--- ORGANIC SOLUTION ---
+EN: Prune affected leaves and spray Pseudomonas fluorescens (20 g/L) on fresh foliage.
+HI: खराब पत्तियों की छंटाई करें और स्यूडोमोनास फ्लोरोसेंस (20 ग्राम/लीटर पानी) का छिड़काव करें।
+
+--- CHEMICAL / SPRAY SOLUTION ---
+EN: Spray Propiconazole 25 EC (1 ml/L) or Copper Oxychloride (2.5 g/L) alternating sprays.
+HI: प्रोपीकोनाजोल 25 EC (1 मिली/लीटर) या कॉपर ऑक्सीक्लोराइड (2.5 ग्राम/लीटर) का छिड़काव करें।
+
+Prevention: Maintain clean drainage channels and proper plant spacing.
+Source: MP Horticulture & ICAR Banana Advisory

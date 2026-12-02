@@ -1,0 +1,41 @@
+Dataset ID: MP-WHT-01
+Season: Rabi
+Crop: Wheat (Gehun)
+Category: Disease
+Disease / Pest (English): Wheat Yellow & Leaf Rust
+Disease / Pest (Hindi): गेहूँ का पीला रतुआ रोग (Yellow Rust)
+Cause: Puccinia striiformis (Fungus)
+Severity: High
+High-Risk MP Districts: Bhopal, Sehore, Vidisha, Narmadapuram (Hoshangabad)
+
+--- SYMPTOMS ---
+1. Yellow or orange powdery stripes running parallel along wheat leaves
+2. Yellow rust powder rubs off onto fingers when leaves are touched
+3. Leaves dry early leading to small or shriveled grains
+
+--- SUMMARY (EN) ---
+Your wheat crop shows signs of Yellow Rust, a fast-spreading fungal disease during cool humid mornings in Bhopal and surrounding districts.
+
+--- SUMMARY (HI) ---
+आपकी गेहूँ की फसल में पीला रतुआ (Yellow Rust) रोग के लक्षण हैं, जो ठंड और नमी वाले मौसम में तेजी से फैलता है।
+
+--- IMMEDIATE ACTION STEPS (EN) ---
+1. Check if yellow powder comes off on your fingers when rubbing the leaf stripes.
+2. Do not apply extra urea fertilizer right now, as it increases fungal spread.
+3. Spray recommended fungicide immediately in the morning or evening when wind is low.
+
+--- IMMEDIATE ACTION STEPS (HI) ---
+1. पत्ती की पीली धारियों को उंगली से छूकर देखें—पीला पाउडर लग रहा है तो यह पीला रतुआ है।
+2. अभी खेत में अतिरिक्त यूरिया न डालें, इससे रोग तेजी से बढ़ता है।
+3. सुबह या शाम को हल्की हवा में अनुशंसित फफूंदनाशी का छिड़काव तुरंत करें।
+
+--- ORGANIC SOLUTION ---
+EN: Remove early isolated affected plants and apply Trichoderma or Neem-based protective spray; maintain balanced irrigation.
+HI: शुरुआती संक्रमित पौधों को सावधानी से निकाल दें और ट्राइकोडर्मा या नीम आधारित जैविक घोल का छिड़काव करें।
+
+--- CHEMICAL / SPRAY SOLUTION ---
+EN: Spray Propiconazole 25 EC (1 ml per liter water) or Tebuconazole 25.9 EC (1 ml/L) using 200 liters of water per acre.
+HI: प्रोपीकोनाजोल 25 EC (1 मिली प्रति लीटर पानी) या टेबुकोनाजोल 25.9 EC (1 मिली/लीटर) का 200 लीटर पानी प्रति एकड़ की दर से छिड़काव करें।
+
+Prevention: Sow rust-tolerant varieties (HI-1544, GW-322, MP-1203) before mid-November.
+Source: ICAR-IIWBR & JNKVV Madhya Pradesh Wheat Advisory

@@ -1,0 +1,6 @@
+{
+  "name": "KrishiSahayak — SIH25076",
+  "description": "AI-Based Farmer Query Support and Advisory System (SIH25076) featuring multilingual voice/text advisory, crop disease image diagnosis, and Krishi Officer escalation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

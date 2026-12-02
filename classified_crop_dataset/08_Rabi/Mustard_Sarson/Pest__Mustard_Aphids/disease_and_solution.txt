@@ -1,0 +1,41 @@
+Dataset ID: MP-MUS-08
+Season: Rabi
+Crop: Mustard (Sarson)
+Category: Pest
+Disease / Pest (English): Mustard Aphids (Mahoo)
+Disease / Pest (Hindi): सरसों का माहू कीट (Aphids)
+Cause: Lipaphis erysimi (Sap-sucking insect)
+Severity: Medium
+High-Risk MP Districts: Bhopal, Gwalior, Vidisha, Sagar
+
+--- SYMPTOMS ---
+1. Clusters of tiny green/yellow insects covering flower shoots and pods
+2. Sticky honeydew on leaves and curling of top shoots
+3. Poor pod formation and weak seeds
+
+--- SUMMARY (EN) ---
+Sticky clusters of tiny green insects on mustard tips are Aphids (Mahoo), which suck plant sap during cloudy Rabi days.
+
+--- SUMMARY (HI) ---
+सरसों की फलियों और कोमल टहनियों पर चिपके छोटे हरे कीड़े माहू (चेपा) हैं, जो पौधे का रस चूसते हैं।
+
+--- IMMEDIATE ACTION STEPS (EN) ---
+1. Clip off early isolated aphid-infested shoots and destroy them.
+2. Set up yellow sticky traps along field borders.
+3. Spray neem or recommended systemic insecticide if >20% shoots are covered.
+
+--- IMMEDIATE ACTION STEPS (HI) ---
+1. शुरुआत में केवल कुछ पौधों पर माहू दिखे तो प्रभावित टहनी तोड़कर नष्ट कर दें।
+2. खेत के किनारों पर पीले चिपचिपे कार्ड लगाएं।
+3. प्रकोप बढ़ने पर नीम तेल या अनुशंसित कीटनाशक का छिड़काव करें।
+
+--- ORGANIC SOLUTION ---
+EN: Spray Neem oil 1500 ppm (3 ml/L water) or insecticidal soap solution.
+HI: नीम तेल 1500 ppm (3 मिली प्रति लीटर पानी) का छिड़काव करें।
+
+--- CHEMICAL / SPRAY SOLUTION ---
+EN: Spray Imidacloprid 17.8 SL (0.4 ml/L) or Thiamethoxam 25 WG (0.2 g/L).
+HI: इमिडाक्लोप्रिड 17.8 SL (0.4 मिली/लीटर) या थायोमेथोक्साम 25 WG (0.2 ग्राम/लीटर) का छिड़काव करें।
+
+Prevention: Sow mustard before October 25 to escape peak February aphid buildup.
+Source: RVSKVV Gwalior & Bhopal KVK Guide

@@ -1,0 +1,41 @@
+Dataset ID: MP-CHM-07
+Season: Rabi
+Crop: Gram (Chana)
+Category: Pest
+Disease / Pest (English): Gram Pod Borer (Illi)
+Disease / Pest (Hindi): चने की इल्ली (Pod Borer)
+Cause: Helicoverpa armigera (Caterpillar)
+Severity: High
+High-Risk MP Districts: Vidisha, Raisen, Bhopal, Sagar
+
+--- SYMPTOMS ---
+1. Greenish caterpillars boring circular holes into young gram pods
+2. Chewed flowers and hollowed seeds inside pods
+3. Droppings seen on leaves near developing pods
+
+--- SUMMARY (EN) ---
+Circular holes in gram pods are caused by Gram Pod Borer (Illi), which eats developing grains inside the pod.
+
+--- SUMMARY (HI) ---
+चने की फलियों में गोल छेद इल्ली (Pod Borer) के कारण होते हैं, जो दाने को अंदर से खा जाती है।
+
+--- IMMEDIATE ACTION STEPS (EN) ---
+1. Install 4–5 pheromone traps and 15 T-shaped bird perches per acre.
+2. Inspect 10 plants randomly; spray if you see more than 2 caterpillars per meter row.
+3. Spray during evening hours when caterpillars actively feed.
+
+--- IMMEDIATE ACTION STEPS (HI) ---
+1. प्रति एकड़ 4–5 फेरोमोन ट्रैप और 15 पक्षी बैठने के T-स्टैंड लगाएं।
+2. खेत में निरीक्षण करें; प्रति मीटर कतार में 2 से अधिक इल्ली दिखने पर छिड़काव करें।
+3. शाम के समय छिड़काव करें जब इल्लियां सबसे ज्यादा सक्रिय होती हैं।
+
+--- ORGANIC SOLUTION ---
+EN: Spray HaNPV (250 LE/acre) or Neem Seed Kernel Extract (5%).
+HI: HaNPV जैविक घोल या 5% नीम निंबोली अर्क (NSKE) का छिड़काव करें।
+
+--- CHEMICAL / SPRAY SOLUTION ---
+EN: Spray Emamectin Benzoate 5 SG (0.4 g/L) or Chlorantraniliprole 18.5 SC (0.3 ml/L).
+HI: इमामेक्टिन बेंजोएट 5 SG (0.4 ग्राम/लीटर) या क्लोरेंट्रानिलिप्रोल 18.5 SC (0.3 मिली/लीटर) का छिड़काव करें।
+
+Prevention: Deep summer ploughing and intercropping 1 row of coriander/linseed.
+Source: RAK College Sehore & MP Krishi Advisory

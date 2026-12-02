@@ -1,0 +1,41 @@
+Dataset ID: MP-TOM-03
+Season: Rabi
+Crop: Vegetables (Tomato / Onion)
+Category: Disease
+Disease / Pest (English): Tomato Early Blight
+Disease / Pest (Hindi): टमाटर का अगेती झुलसा रोग (Early Blight)
+Cause: Alternaria solani (Fungus)
+Severity: Medium
+High-Risk MP Districts: Bhopal, Sehore, Indore, Ujjain
+
+--- SYMPTOMS ---
+1. Dark brown spots with circular target-like rings on older lower leaves
+2. Yellow halo surrounding the dark leaf spots
+3. Leaves turn yellow and drop prematurely
+
+--- SUMMARY (EN) ---
+Dark brown circular rings with yellow borders on tomato leaves indicate Early Blight fungus, common in humid weather.
+
+--- SUMMARY (HI) ---
+टमाटर की निचली पत्तियों पर गोल छल्ले जैसे भूरे धब्बे और चारों ओर पीलापन अगेती झुलसा फफूंद रोग है।
+
+--- IMMEDIATE ACTION STEPS (EN) ---
+1. Remove the badly infected lower leaves touching the soil.
+2. Avoid overhead sprinkler watering in the evening; water near the roots instead.
+3. Apply a protective fungicide spray on remaining healthy foliage.
+
+--- IMMEDIATE ACTION STEPS (HI) ---
+1. जमीन से छूती हुई अधिक संक्रमित निचली पत्तियों को तोड़कर खेत से दूर फेंक दें।
+2. शाम के समय ऊपर से सिंचाई न करें, केवल जड़ों के पास पानी दें।
+3. बचे हुए स्वस्थ पौधों पर सुरक्षात्मक फफूंदनाशी का छिड़काव करें।
+
+--- ORGANIC SOLUTION ---
+EN: Spray Trichoderma viride (5 g/L) or Neem-based bio-fungicide at 7–10 day intervals.
+HI: ट्राइकोडर्मा विरिडी (5 ग्राम/लीटर पानी) या नीम आधारित जैविक फफूंदनाशी का 7–10 दिन में छिड़काव करें।
+
+--- CHEMICAL / SPRAY SOLUTION ---
+EN: Spray Mancozeb 75 WP (2 g/L water) or Azoxystrobin + Difenoconazole (1 ml/L) as per label.
+HI: मैंकोज़ेब 75 WP (2 ग्राम/लीटर पानी) या एज़ोक्सीस्ट्रोबिन + डाइफेनोकोनाज़ोल (1 मिली/लीटर) का छिड़काव करें।
+
+Prevention: Use raised beds, stake tomato plants for airflow, and follow 2-year crop rotation.
+Source: MP Krishi Vigyan Kendra Vegetable Guide

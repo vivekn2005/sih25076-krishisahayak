@@ -1,0 +1,41 @@
+Dataset ID: MP-VEG-06
+Season: Kharif
+Crop: Vegetables (Tomato / Onion)
+Category: Disease
+Disease / Pest (English): Leaf Yellowing & Fungal Wilt
+Disease / Pest (Hindi): पत्ती पीलापन एवं उकठा (Wilt) रोग
+Cause: Fusarium / Phytophthora Soil Fungus
+Severity: High
+High-Risk MP Districts: Bhopal, Sehore, Indore, Ujjain
+
+--- SYMPTOMS ---
+1. Yellowing of lower leaves starting near the base of the stem
+2. Dark rotting patches spreading on yellowing leaves
+3. Stem base browning and plant drooping during afternoon sun
+
+--- SUMMARY (EN) ---
+Rapid yellowing with dark leaf patches and stem base weakness points to soil-borne Fungal Wilt triggered by excess moisture.
+
+--- SUMMARY (HI) ---
+नीचे की पत्तियों का पीला पड़कर काले धब्बों के साथ मुरझाना मिट्टी जनित उकठा (फफूंद) रोग के संकेत हैं।
+
+--- IMMEDIATE ACTION STEPS (EN) ---
+1. Stop heavy irrigation immediately and loosen topsoil around roots for airflow.
+2. Drench the root zone (not just leaves) with Trichoderma or Copper fungicide.
+3. Remove severely wilted plants with root soil to prevent spread.
+
+--- IMMEDIATE ACTION STEPS (HI) ---
+1. तुरंत भारी सिंचाई बंद करें और जड़ों के पास हवा जाने के लिए हल्की गुड़ाई करें।
+2. केवल पत्तियों पर नहीं, बल्कि जड़ों के पास फफूंदनाशी घोल की ड्रेंचिंग करें।
+3. पूरी तरह सूख चुके पौधों को जड़ सहित खेत से निकाल दें।
+
+--- ORGANIC SOLUTION ---
+EN: Drench root zone with Trichoderma viride (5 g/L water) mixed with well-rotted compost.
+HI: ट्राइकोडर्मा विरिडी (5 ग्राम/लीटर पानी) को सड़ी गोबर खाद के साथ जड़ों के पास डालें।
+
+--- CHEMICAL / SPRAY SOLUTION ---
+EN: Drench plant root collar with Copper Oxychloride (2.5 g/L) or Carbendazim (1.5 g/L).
+HI: कॉपर ऑक्सीक्लोराइड (2.5 ग्राम/लीटर) या कार्बेन्डाजिम (1.5 ग्राम/लीटर) का घोल जड़ों के पास डालें।
+
+Prevention: Grow on raised beds and practice 2-year crop rotation.
+Source: MP Krishi Vigyan Kendra Advisory

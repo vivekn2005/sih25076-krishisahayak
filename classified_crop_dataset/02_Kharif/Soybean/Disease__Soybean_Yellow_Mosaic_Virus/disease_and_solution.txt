@@ -1,0 +1,41 @@
+Dataset ID: MP-SOY-02
+Season: Kharif
+Crop: Soybean
+Category: Disease
+Disease / Pest (English): Soybean Yellow Mosaic Virus
+Disease / Pest (Hindi): सोयाबीन का पीला मोज़ेक रोग (Yellow Mosaic)
+Cause: Mungbean Yellow Mosaic Virus (spread by Whitefly)
+Severity: High
+High-Risk MP Districts: Bhopal, Sehore, Indore, Ujjain, Dewas
+
+--- SYMPTOMS ---
+1. Bright yellow and green mottled patches on young soybean leaves
+2. Stunted plant growth with fewer pods per plant
+3. Tiny whiteflies visible on the underside of leaves
+
+--- SUMMARY (EN) ---
+Yellow and green patches on soybean leaves indicate Yellow Mosaic Virus, which spreads from plant to plant through whiteflies.
+
+--- SUMMARY (HI) ---
+सोयाबीन की पत्तियों पर पीले-हरे चकत्ते पीला मोज़ेक वायरस के कारण होते हैं, जिसे सफेद मक्खी (Whitefly) फैलाती है।
+
+--- IMMEDIATE ACTION STEPS (EN) ---
+1. Uproot and bury badly yellowed plants carefully so the virus does not spread.
+2. Install 10–12 yellow sticky traps per acre to catch whiteflies.
+3. Spray a whitefly control solution across the field to protect healthy plants.
+
+--- IMMEDIATE ACTION STEPS (HI) ---
+1. अधिक पीले पड़े पौधों को उखाड़कर खेत से बाहर नष्ट कर दें ताकि रोग अन्य पौधों में न फैले।
+2. सफेद मक्खी पकड़ने के लिए प्रति एकड़ 10–12 पीले चिपचिपे ट्रैप लगाएं।
+3. स्वस्थ पौधों को बचाने के लिए सफेद मक्खी नियंत्रण दवा का छिड़काव करें।
+
+--- ORGANIC SOLUTION ---
+EN: Spray Neem oil 1500 ppm (3 ml/L water) and keep field bunds clean from host weeds.
+HI: नीम तेल 1500 ppm (3 मिली प्रति लीटर पानी) का छिड़काव करें और खेत की मेड़ों से खरपतवार साफ रखें।
+
+--- CHEMICAL / SPRAY SOLUTION ---
+EN: Spray Thiamethoxam 25 WG (0.2 g/L) or Imidacloprid 17.8 SL (0.5 ml/L) to stop whitefly spread.
+HI: थायोमेथोक्साम 25 WG (0.2 ग्राम/लीटर) या इमिडाक्लोप्रिड 17.8 SL (0.5 मिली/लीटर) का छिड़काव सफेद मक्खी रोकने के लिए करें।
+
+Prevention: Use resistant varieties (JS 20-34, JS 20-69) and perform seed treatment before sowing.
+Source: ICAR-IISR Indore & RVSKVV Soybean Advisory

@@ -1,0 +1,41 @@
+Dataset ID: MP-MAIZE-09
+Season: Kharif
+Crop: Maize (Makka)
+Category: Pest
+Disease / Pest (English): Maize Fall Armyworm
+Disease / Pest (Hindi): मक्का का फॉल आर्मीवर्म कीट
+Cause: Spodoptera frugiperda (Caterpillar)
+Severity: High
+High-Risk MP Districts: Chhindwara, Betul, Bhopal, Sehore, Indore
+
+--- SYMPTOMS ---
+1. Ragged elongated feeding holes in young maize whorl leaves
+2. Sawdust-like dark faecal pellets (frass) inside the central whorl
+3. Striped caterpillar hiding deep inside the leaf funnel
+
+--- SUMMARY (EN) ---
+Ragged holes and sawdust-like droppings inside maize leaf whorls confirm Fall Armyworm caterpillar attack.
+
+--- SUMMARY (HI) ---
+मक्का की पत्तियों में बड़े कटे हुए छेद और बीच के गभोट (पोंगे) में बुरादे जैसी बीट फॉल आर्मीवर्म कीट का संकेत है।
+
+--- IMMEDIATE ACTION STEPS (EN) ---
+1. Inspect the central whorl of 20 plants; treat immediately if >10% plants show fresh damage.
+2. Apply dry sand + lime (9:1) or neem-mixed soil directly into the whorl at early stage.
+3. Spray targeted insecticide directly into the leaf funnel during early morning.
+
+--- IMMEDIATE ACTION STEPS (HI) ---
+1. खेत में पौधों के बीच के गभोट की जांच करें; 10% से ज्यादा पौधों में नुकसान दिखे तो तुरंत उपचार करें।
+2. शुरुआती अवस्था में नीम खली या सूखी रेत + चूना (9:1) पौधे के गभोट में डालें।
+3. सुबह के समय कीटनाशक का घोल सीधे पौधे के पोंगे (Whorl) के अंदर छिड़कें।
+
+--- ORGANIC SOLUTION ---
+EN: Spray Azadirachtin 1500 ppm (5 ml/L) or Metarhizium anisopliae (5 g/L) into the whorl.
+HI: नीम कीटनाशक (एजाडिरेक्टिन 1500 ppm, 5 मिली/लीटर) या मेटाराइजियम जैविक दवा गभोट में छिड़कें।
+
+--- CHEMICAL / SPRAY SOLUTION ---
+EN: Spray Spinetoram 11.7 SC (0.5 ml/L) or Emamectin Benzoate 5 SG (0.4 g/L) targeting the whorl.
+HI: स्पाइनेटोरम 11.7 SC (0.5 मिली/लीटर) या इमामेक्टिन बेंजोएट 5 SG (0.4 ग्राम/लीटर) गभोट में छिड़कें।
+
+Prevention: Install 4 pheromone traps/acre and sow maize uniformly across neighboring fields.
+Source: ICAR-IIMR & JNKVV Maize Protection Guide

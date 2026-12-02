@@ -1,0 +1,41 @@
+Dataset ID: MP-PAD-04
+Season: Kharif
+Crop: Paddy (Rice)
+Category: Disease
+Disease / Pest (English): Paddy Leaf Blast
+Disease / Pest (Hindi): धान का झोंका रोग (Paddy Leaf Blast)
+Cause: Magnaporthe oryzae (Fungus)
+Severity: High
+High-Risk MP Districts: Raisen, Narmadapuram (Hoshangabad), Jabalpur, Bhopal
+
+--- SYMPTOMS ---
+1. Diamond or eye-shaped spots with grey centers and dark brown borders on leaves
+2. Blackening near panicle neck causing unfilled chaffy grains
+3. Rapid spread in densely fertilized fields
+
+--- SUMMARY (EN) ---
+Eye-shaped grey-center spots on paddy leaves indicate Paddy Leaf Blast, which can reduce grain filling if untreated.
+
+--- SUMMARY (HI) ---
+धान की पत्तियों पर आंख के आकार के भूरे-स्लेटी धब्बे झोंका (ब्लास्ट) रोग के लक्षण हैं। समय पर नियंत्रण जरूरी है।
+
+--- IMMEDIATE ACTION STEPS (EN) ---
+1. Stop nitrogen/urea top-dressing temporarily until spots are controlled.
+2. Maintain shallow standing water without letting the field dry completely.
+3. Spray recommended blast fungicide uniformly across affected patches.
+
+--- IMMEDIATE ACTION STEPS (HI) ---
+1. रोग नियंत्रण होने तक खेत में यूरिया (नाइट्रोजन) देना तुरंत रोक दें।
+2. खेत में हल्की नमी बनाए रखें और मेड़ों से खरपतवार साफ करें।
+3. प्रभावित क्षेत्र में अनुशंसित फफूंदनाशी का समान रूप से छिड़काव करें।
+
+--- ORGANIC SOLUTION ---
+EN: Spray Pseudomonas fluorescens (10 g/L water) at early symptom stage.
+HI: शुरुआती अवस्था में स्यूडोमोनास फ्लोरोसेंस (10 ग्राम प्रति लीटर पानी) का छिड़काव करें।
+
+--- CHEMICAL / SPRAY SOLUTION ---
+EN: Spray Tricyclazole 75 WP (0.6 g/L water) or Carbendazim 50 WP (1 g/L water).
+HI: ट्राइसाइक्लाजोल 75 WP (0.6 ग्राम/लीटर पानी) या कार्बेन्डाजिम 50 WP (1 ग्राम/लीटर) का छिड़काव करें।
+
+Prevention: Treat seeds before nursery sowing and clear bund grasses.
+Source: JNKVV Jabalpur Rice Protection Guide
